@@ -146,3 +146,4 @@ Each article is a folder with its page and its images at full size.
 
 - [Agent or workflow? Ask what the work touches](01-agent-or-workflow/README.md)
 - [The model proposes. Who decides?](02-who-holds-authority/README.md)
+- [How much may an agent do on its own? Decide it tool by tool](03-how-much-alone/README.md)
