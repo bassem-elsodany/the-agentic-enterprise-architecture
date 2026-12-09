@@ -149,3 +149,4 @@ Each article is a folder with its page and its images at full size.
 - [How much may an agent do on its own? Decide it tool by tool](03-how-much-alone/README.md)
 - [Raw tables or governed data products? Decide what a number means before an agent reports it](04-data-products/README.md)
 - [Agent-written or approved queries?](05-approved-queries/README.md)
+- [Who owns what the agent remembers?](06-memory/README.md)
